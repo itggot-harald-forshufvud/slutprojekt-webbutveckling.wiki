@@ -15,3 +15,5 @@ Jag siktar på A-nivå, så jag kommer att använda mig av ett icke-destruktivt 
 
 Jag ska lägga in lite knappar och ikoner i ett spritesheet 
 
+![](https://github.com/itggot-harald-forshufvud/slutprojekt-webbutveckling/blob/master/misc/DSC_0012.JPG)
+![](https://github.com/itggot-harald-forshufvud/slutprojekt-webbutveckling/blob/master/misc/DSC_0013.JPG)

@@ -1,4 +1,4 @@
-## Sidbeskrivning
+## Idebeskrivning
 En informativ sida om Stiftelsen Svenska Kryssarklubbens Seglarskola. Sidan ska innehålla kursprogram, information om organisationen samt kontaktuppgifter
 
 ## Sidstrukturer

@@ -1,5 +1,24 @@
 ***
 
+# 2018-05-18
+
+## Vad har jag gjort idag?
+
+* Lagt till flera sidor
+* Lagt till en nav och js som styr den
+
+## Vad har du lärt dig/vad var svårt att förstå?
+
+* Det var svårt att skriva javascript 
+* Jag repeterade hur man infogade material-icons (känndes som något nytt)
+
+## Vad ska du göra nästa gång?
+
+* Photoshopa för att få det gjort
+* Css till resten av mina sidor och min nav
+
+***
+
 # 2018-05-04
 
 ## Vad har jag gjort idag?

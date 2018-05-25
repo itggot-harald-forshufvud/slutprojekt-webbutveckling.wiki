@@ -1,4 +1,39 @@
+# 2018-05-25
+
+## Vad har jag gjort idag?
+
+* Jag har gjort fler sidor och gjort klart min startsida
+
+## Vad har du lärt dig/vad var svårt att förstå?
+
+* Jag har lärt mig hur man roterar en material-icon
+* Jag lärde mig hur man gör checkboxes
+* Det var svårt att identifiera problem
+
+## Vad ska du göra nästa gång?
+
+* Photoshop
+* Göra klart det jag hinner (final touches)
+
+# 2018-05-24
+
+## Vad har jag gjort idag?
+
+* Arbetade med nav och js
+
+## Vad har du lärt dig/vad var svårt att förstå?
+
+* Svårt att identifiera problem
+* Lärt mig hur man på bästa sätt använder material-icons
+
+## Vad ska du göra nästa gång?
+
+* Fortsätta med naven och js
+* Göra mer innehåll på de andra sidorna
+
+
 ***
+
 
 # 2018-05-18
 
